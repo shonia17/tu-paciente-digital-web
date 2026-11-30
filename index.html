@@ -1,0 +1,427 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tu Paciente Digital | Consultoría en Comunicación y Atención en Salud</title>
+  <meta name="description" content="Detecta dónde se escapan tus pacientes antes de llegar a consulta. Consultoría estratégica en comunicación, auditoría P.C.R., estandarización, formación de equipos y asistentes digitales para clínicas, laboratorios y médicos.">
+  <meta name="theme-color" content="#084C7F">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Tu Paciente Digital | Diagnóstico de fuga de pacientes y consultoría en salud">
+  <meta property="og:description" content="Calcula cuánto pierde tu centro de salud por fallas en la atención y conoce cómo resolverlo con procesos, capacitación y tecnología humana.">
+  <meta property="og:image" content="assets/images/sonia-hero.jpg">
+  <link rel="icon" type="image/png" href="assets/images/logo-tpd.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600;700;800&family=Source+Sans+3:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#contenido-principal">Ir al contenido principal</a>
+
+  <header class="site-header" id="inicio">
+    <div class="wrap header-inner">
+      <a class="brand-link" href="#inicio" aria-label="Tu Paciente Digital, inicio">
+        <img class="brand-logo" src="assets/images/logo-tpd.png" alt="Tu Paciente Digital" width="180" height="53">
+      </a>
+
+      <nav class="site-nav" id="navegacion" aria-label="Navegación principal">
+        <ul class="nav-list">
+          <li><a class="nav-link" href="#calculadora">Calculadora</a></li>
+          <li><a class="nav-link" href="#servicios">Servicios</a></li>
+          <li><a class="nav-link" href="#metodo">Cómo trabajo</a></li>
+          <li><a class="nav-link" href="#sobre-mi">Quién soy</a></li>
+        </ul>
+        <a class="btn btn-primary nav-cta" href="#calculadora">Calcular mi fuga</a>
+      </nav>
+
+      <button class="menu-toggle" type="button" aria-label="Abrir menú de navegación" aria-expanded="false" aria-controls="navegacion">
+        <span class="menu-line"></span>
+        <span class="menu-line"></span>
+      </button>
+    </div>
+  </header>
+
+  <main id="contenido-principal">
+    <!-- SECCIÓN 1: PORTADA -->
+    <section class="hero" aria-labelledby="hero-title">
+      <div class="wrap hero-grid">
+        <div class="hero-copy hero-enter">
+          <h1 id="hero-title" class="hero-title">Detecta dónde se escapan tus pacientes antes de llegar a consulta</h1>
+          <p class="hero-lead">
+            Consultoría estratégica en comunicación y procesos de atención para clínicas, laboratorios clínicos y médicos especialistas. Con la experiencia para detectar fugas y aportar soluciones reales.
+          </p>
+          <div class="hero-actions">
+            <a class="btn btn-primary btn-lg" href="#calculadora">Calcular mi fuga de pacientes</a>
+            <a class="btn btn-secondary btn-lg" href="https://wa.me/584124946000?text=Hola%20Sonia%2C%20quisiera%20conversar%20sobre%20la%20atenci%C3%B3n%20al%20paciente%20en%20mi%20centro%20de%20salud." target="_blank" rel="noopener noreferrer">Conversar por WhatsApp</a>
+          </div>
+          <p class="hero-credential">
+            Lcda. Sonia Riera · Bioanálisis y Estrategia en Comunicación en Salud · Venezuela y Latinoamérica desde 2019
+          </p>
+        </div>
+
+        <div class="hero-media hero-enter hero-enter-delay">
+          <div class="hero-frame">
+            <img
+              src="assets/images/sonia-hero.jpg"
+              alt="Lcda. Sonia Riera, fundadora de Tu Paciente Digital"
+              width="1200"
+              height="1600"
+              loading="eager"
+              fetchpriority="high"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 2: CALCULADORA INTERACTIVA -->
+    <section class="section section-tint" id="calculadora" aria-labelledby="calc-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="calc-title" class="section-title">Diagnóstico rápido de fuga de pacientes</h2>
+          <p class="section-intro">
+            Muchas organizaciones invierten en atraer pacientes, pero pierden oportunidades todos los días en recepción, WhatsApp o seguimiento. Prueba con los números de tu centro para estimar cuánto se queda en el camino.
+          </p>
+        </div>
+
+        <div class="calc-shell">
+          <div class="calc-inputs">
+            <div class="field-group">
+              <label class="field-label" id="tipo-centro-label">1. Tipo de organización</label>
+              <div class="segment-group" role="radiogroup" aria-labelledby="tipo-centro-label">
+                <button type="button" class="segment-btn is-active" role="radio" aria-checked="true" data-org="consultorio" data-ticket="50" data-lost="6">
+                  Consultorio médico
+                </button>
+                <button type="button" class="segment-btn" role="radio" aria-checked="false" data-org="laboratorio" data-ticket="35" data-lost="14">
+                  Laboratorio clínico
+                </button>
+                <button type="button" class="segment-btn" role="radio" aria-checked="false" data-org="clinica" data-ticket="90" data-lost="18">
+                  Clínica o centro médico
+                </button>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label class="field-label" for="ticket-input">2. Valor promedio de una consulta o estudio (USD)</label>
+                <div class="number-pill">
+                  <span class="currency-prefix" aria-hidden="true">$</span>
+                  <input id="ticket-input" class="number-input" type="number" min="5" max="5000" step="5" value="50" inputmode="numeric">
+                </div>
+              </div>
+              <input id="ticket-range" class="range-input" type="range" min="10" max="300" step="5" value="50" aria-label="Ajustar valor promedio de consulta o estudio">
+              <div class="range-scale" aria-hidden="true">
+                <span>$10</span>
+                <span>$150</span>
+                <span>$300+</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <div class="field-label-row">
+                <label class="field-label" for="lost-input">3. Personas que consultan a la semana y no concretan</label>
+                <div class="number-pill">
+                  <input id="lost-input" class="number-input" type="number" min="1" max="500" step="1" value="6" inputmode="numeric">
+                  <span class="unit-suffix" aria-hidden="true">/ sem</span>
+                </div>
+              </div>
+              <input id="lost-range" class="range-input" type="range" min="1" max="50" step="1" value="6" aria-label="Ajustar cantidad semanal de pacientes que no concretan">
+              <div class="range-scale" aria-hidden="true">
+                <span>1 paciente</span>
+                <span>25 pacientes</span>
+                <span>50+ pacientes</span>
+              </div>
+            </div>
+
+            <div class="field-group">
+              <span class="field-label" id="fallas-label">4. ¿Dónde notas más fallas hoy? (marca las que apliquen)</span>
+              <div class="chip-grid" role="group" aria-labelledby="fallas-label">
+                <button type="button" class="issue-chip is-selected" aria-pressed="true" data-issue="Demora al responder WhatsApp" data-service="asistentes">
+                  Demora al responder WhatsApp
+                </button>
+                <button type="button" class="issue-chip is-selected" aria-pressed="true" data-issue="Falta de seguimiento a quienes preguntan" data-service="auditoria">
+                  Falta de seguimiento
+                </button>
+                <button type="button" class="issue-chip" aria-pressed="false" data-issue="Información distinta según quién atiende" data-service="manual">
+                  Información distinta según quién atiende
+                </button>
+                <button type="button" class="issue-chip" aria-pressed="false" data-issue="Cambios de turno sin protocolo" data-service="manual">
+                  Cambios de turno sin protocolo
+                </button>
+                <button type="button" class="issue-chip" aria-pressed="false" data-issue="Agendamiento confuso o lento" data-service="auditoria">
+                  Agendamiento confuso
+                </button>
+                <button type="button" class="issue-chip" aria-pressed="false" data-issue="Atención poco empática en recepción" data-service="capacitacion">
+                  Trato frío o apurado en recepción
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <aside class="calc-output" aria-live="polite">
+            <div class="output-top">
+              <p class="output-label">Estimación de fuga mensual</p>
+              <p class="output-main-figure" id="out-monthly">$1,200</p>
+              <p class="output-subnote" id="out-formula">
+                Calculado con tus datos: 6 pacientes por semana × $50 promedio.
+              </p>
+            </div>
+
+            <div class="output-metrics">
+              <div class="metric-box">
+                <span class="metric-label">Por semana</span>
+                <strong class="metric-value" id="out-weekly">$300</strong>
+              </div>
+              <div class="metric-box">
+                <span class="metric-label">En un año</span>
+                <strong class="metric-value" id="out-yearly">$14,400</strong>
+              </div>
+            </div>
+
+            <div class="output-reading">
+              <h3 class="reading-title">Lectura preliminar</h3>
+              <p class="reading-text" id="out-reading">
+                Con demora en WhatsApp y falta de seguimiento, buena parte de tu esfuerzo por atraer pacientes se enfría antes de llegar a la agenda. Una auditoría de atención junto con criterios claros de respuesta suele cerrar rápido esa brecha.
+              </p>
+            </div>
+
+            <div class="output-actions">
+              <a id="whatsapp-diagnostic-btn" class="btn btn-teal btn-full" href="https://wa.me/584124946000" target="_blank" rel="noopener noreferrer">
+                Enviar este diagnóstico por WhatsApp
+              </a>
+              <button type="button" class="reset-link" id="calc-reset">Restablecer valores</button>
+            </div>
+          </aside>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 3: SERVICIOS -->
+    <section class="section" id="servicios" aria-labelledby="services-title">
+      <div class="wrap">
+        <div class="section-header">
+          <h2 id="services-title" class="section-title">Cómo resolvemos las fugas de atención</h2>
+          <p class="section-intro">
+            La experiencia del paciente comienza mucho antes de entrar al consultorio. Intervenimos en los procesos, las personas y las herramientas, sin venderte soluciones de agencia genéricas.
+          </p>
+        </div>
+
+        <div class="services-grid">
+          <article class="service-item">
+            <div class="service-accent" aria-hidden="true"></div>
+            <h3 class="service-title">Auditoría e Intervención P.C.R.</h3>
+            <p class="service-subtitle">Protocolo, Comunicación y Resultados</p>
+            <p class="service-body">
+              Evaluamos tus puntos de contacto reales —recepción, WhatsApp, teléfono y procesos operativos inherentes al servicio al paciente— para ver exactamente dónde se enfría o se pierde cada persona.
+            </p>
+          </article>
+
+          <article class="service-item">
+            <div class="service-accent" aria-hidden="true"></div>
+            <h3 class="service-title">Manuales de estandarización</h3>
+            <p class="service-subtitle">Un mismo criterio en cada turno y sede</p>
+            <p class="service-body">
+              Transformamos los hallazgos en protocolos concretos, flujos de respuesta y responsabilidades claras para que la calidad de tu atención no dependa de quién esté sentado en recepción ese día.
+            </p>
+          </article>
+
+          <article class="service-item">
+            <div class="service-accent" aria-hidden="true"></div>
+            <h3 class="service-title">Formación de equipos de atención</h3>
+            <p class="service-subtitle">Capacitaciones prácticas y mesas de trabajo</p>
+            <p class="service-body">
+              Trabajamos directamente con asistentes, recepcionistas y coordinadores para adoptar los procedimientos y asumir su rol estratégico: en salud, orientar bien y concretar una cita es un acto de servicio.
+            </p>
+          </article>
+
+          <article class="service-item">
+            <div class="service-accent" aria-hidden="true"></div>
+            <h3 class="service-title">Asistentes digitales y estrategia en salud</h3>
+            <p class="service-subtitle">Bots médicos con tu tono y tus límites</p>
+            <p class="service-body">
+              Diseñamos y entrenamos asistentes virtuales y estrategias de comunicación digital que respetan tus condiciones previas al agendamiento y potencian a tu equipo sin sustituir el trato humano.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 4: CÓMO TRABAJO -->
+    <section class="section section-navy" id="metodo" aria-labelledby="method-title">
+      <div class="wrap method-grid">
+        <div class="method-left">
+          <h2 id="method-title" class="section-title section-title-light">Del diagnóstico al equipo funcionando</h2>
+          <p class="section-intro section-intro-light">
+            Un manual guardado en una gaveta no cambia la experiencia del paciente. Acompaño cada fase para que los procesos se apliquen de verdad en el trabajo diario.
+          </p>
+          <div class="method-photo">
+            <img
+              src="assets/images/capacitacion-pantalla.jpg"
+              alt="Sonia Riera dictando una sesión presencial de atención al paciente"
+              width="720"
+              height="1280"
+              loading="lazy"
+            >
+          </div>
+        </div>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">01</span>
+            <div class="step-content">
+              <h3 class="step-title">Diagnóstico real</h3>
+              <p class="step-body">
+                Observamos cómo atienden hoy tus canales digitales, tu recepción y tus procesos operativos inherentes al servicio al paciente, identificando fugas concretas y casos sin resolver.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">02</span>
+            <div class="step-content">
+              <h3 class="step-title">Estandarización</h3>
+              <p class="step-body">
+                Definimos y documentamos protocolos, criterios de respuesta, condiciones previas al agendamiento y coordinación entre turnos o sedes.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">03</span>
+            <div class="step-content">
+              <h3 class="step-title">Capacitación y herramientas</h3>
+              <p class="step-body">
+                Entrenamos al equipo en mesas de trabajo y configuramos los asistentes digitales que realmente sumen agilidad sin perder cercanía.
+              </p>
+            </div>
+          </li>
+
+          <li class="step-item">
+            <span class="step-num" aria-hidden="true">04</span>
+            <div class="step-content">
+              <h3 class="step-title">Seguimiento</h3>
+              <p class="step-body">
+                Revisamos la adopción de los nuevos criterios junto a tu equipo para corregir desviaciones a tiempo y sostener la mejora.
+              </p>
+            </div>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 5: QUIÉN SOY Y PORTAFOLIO REAL -->
+    <section class="section" id="sobre-mi" aria-labelledby="about-title">
+      <div class="wrap">
+        <div class="about-grid">
+          <div class="about-portrait">
+            <img
+              src="assets/images/sonia-retrato.jpg"
+              alt="Retrato de Sonia Riera, Licenciada en Bioanálisis y Estratega en Comunicación Digital"
+              width="1000"
+              height="1333"
+              loading="lazy"
+            >
+          </div>
+
+          <div class="about-copy">
+            <h2 id="about-title" class="section-title">Sonia Riera · Tu Paciente Digital</h2>
+            <p class="about-role">
+              Licenciada en Bioanálisis y Estratega en Comunicación Digital para el Sector Salud
+            </p>
+            <p class="about-body">
+              No llegué a la comunicación sanitaria desde la publicidad tradicional: conozco cómo funciona un servicio de salud desde adentro. Combino <strong>8 años de experiencia clínica en laboratorio</strong> con <strong>8 años asesorando a médicos, laboratorios clínicos, clínicas y plataformas de salud digital</strong> en Venezuela y Latinoamérica.
+            </p>
+            <p class="about-body">
+              Esa doble mirada me permite entender tanto la operación diaria de tu equipo como lo que siente y espera el paciente desde su primer mensaje.
+            </p>
+            <blockquote class="brand-quote">
+              “En salud, innovar es ser más humanos; y la tecnología funciona cuando es una extensión del talento.”
+            </blockquote>
+          </div>
+        </div>
+
+        <div class="clients-block" aria-labelledby="clients-title">
+          <h3 id="clients-title" class="clients-title">Organizaciones y profesionales que ya dieron el paso</h3>
+          <ul class="clients-list">
+            <li>Laboratorio Clínico Julio César González</li>
+            <li>Laboratorio Clínico La Viña</li>
+            <li>Viña Lab</li>
+            <li>Family Clinix</li>
+            <li>Dra. Maryory Gómez</li>
+            <li>Proyectos de asistentes médicos digitales (AMII)</li>
+          </ul>
+        </div>
+
+        <div class="gallery-strip">
+          <div class="gallery-tile">
+            <img
+              src="assets/images/conferencia-auditorio.jpg"
+              alt="Sonia Riera en conferencia sobre atención al paciente en auditorio médico"
+              width="853"
+              height="1280"
+              loading="lazy"
+            >
+          </div>
+          <div class="gallery-tile">
+            <img
+              src="assets/images/equipo-clinica.jpg"
+              alt="Sonia Riera junto a equipo de clínica en sesión de formación"
+              width="720"
+              height="1280"
+              loading="lazy"
+            >
+          </div>
+          <div class="gallery-tile">
+            <img
+              src="assets/images/mesa-trabajo.jpg"
+              alt="Mesa de trabajo de estandarización con personal de laboratorio clínico"
+              width="867"
+              height="1156"
+              loading="lazy"
+            >
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECCIÓN 6: CIERRE -->
+    <section class="section section-close" id="contacto" aria-labelledby="close-title">
+      <div class="wrap close-inner">
+        <div class="close-copy">
+          <h2 id="close-title" class="section-title">Hablemos sobre la atención en tu centro de salud</h2>
+          <p class="section-intro">
+            Si sospechas que estás perdiendo pacientes entre el primer mensaje y la consulta, revisemos juntos dónde están las fugas y cuál es el paso más práctico para tu equipo.
+          </p>
+        </div>
+        <div class="close-actions">
+          <a class="btn btn-primary btn-lg" href="https://wa.me/584124946000?text=Hola%20Sonia%2C%20vengo%20de%20tu%20p%C3%A1gina%20web%20y%20quiero%20conversar%20sobre%20c%C3%B3mo%20mejorar%20la%20atenci%C3%B3n%20en%20mi%20centro%20de%20salud." target="_blank" rel="noopener noreferrer">
+            Escribir por WhatsApp
+          </a>
+          <a class="btn btn-secondary btn-lg" href="#calculadora">Probar la calculadora</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-grid">
+      <div class="footer-brand">
+        <img class="footer-logo" src="assets/images/logo-tpd.png" alt="Tu Paciente Digital" width="160" height="47">
+        <p class="footer-tagline">Consultoría estratégica en comunicación y procesos de atención en salud.</p>
+      </div>
+
+      <div class="footer-contacts">
+        <a class="footer-link" href="https://wa.me/584124946000" target="_blank" rel="noopener noreferrer">WhatsApp: +58 412 4946000</a>
+        <a class="footer-link" href="mailto:tupacientedigital@gmail.com">tupacientedigital@gmail.com</a>
+        <a class="footer-link" href="https://instagram.com/TuPacienteDigital" target="_blank" rel="noopener noreferrer">Instagram: @TuPacienteDigital</a>
+      </div>
+    </div>
+    <div class="wrap footer-bottom">
+      <p>© <span id="current-year">2026</span> Tu Paciente Digital · Lcda. Sonia Riera</p>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
